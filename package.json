@@ -1,0 +1,28 @@
+{
+  "name": "acos",
+  "version": "0.1.0",
+  "description": "Artificial Cognitive Operating System - A next-generation AI that perceives, learns, remembers, reasons, and acts in 3D space",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && python main.py --port 8001",
+    "build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "setup": "node scripts/setup.js"
+  },
+  "keywords": [
+    "ai",
+    "cognitive-system",
+    "3d-interface",
+    "deep-learning",
+    "knowledge-graph",
+    "spatial-computing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
